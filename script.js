@@ -40,12 +40,11 @@ const game_state = Object.freeze({
     Tutorial: 1,
     Playing: 2,
     Win: 3,
-});
-
+})
 //-------- DEBUG --------
 const debug_hitboxes = false;
 const skip_countdown = false;
-const alternative_start_state = null;
+const alternative_start_state = /*game_state.Playing*/ null;
 
 //------- RENDERING -------
 class renderer {
@@ -337,9 +336,8 @@ class bullet {
     }
     render() {
         this.game.renderer.draw_rotated_image(this.game.bullet_images[this.id], this.x, this.y, bullet_size, -1, this.orientation);
-        if (debug_hitboxes) {
+        if (debug_hitboxes)
             this.game.renderer.draw_ellipse(this.x, this.y, bullet_size / 2, bullet_size / 2, 0, color_codes[this.id], 3);
-        }
     }
 }
 class wall {
