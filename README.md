@@ -25,7 +25,7 @@ Show case of high resolution canvas, healthbars and the shield mechanic.
 <picture><img src="screenshots/destroyed_tank.png" alt="Destroyed tank with particles"/></picture>  
 Particle effects for destroyed tanks.
 
-<picture><img src="screenshots/bullet&tire_particles.png" alt="Bullet &tire particles.png"/></picture>
+<picture><img src="screenshots/bullet&tire_particles.png" alt="Bullet &tire particles.png"/></picture>  
 Particle effects for bullets and tires.
 
 <picture><img src="screenshots/win_screen.png" alt="Win screen"/></picture>
