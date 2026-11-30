@@ -10,7 +10,7 @@ This repository is split into the static website (under the "static" branch, whi
 Made with ❤️ by *purplex1ty*!
 
 ## **Screenshots**
-    [In-Game shot](screenshots/image.png)
+<picture><img src="screenshots/image.png" alt="In-Game Screenshot while countdown is running"/></picture>
 
 ## **Tools used**
 - [GitHub](https://github.com) of course (for hosting and source control)
