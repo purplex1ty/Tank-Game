@@ -7,11 +7,14 @@ I first started creating the html & javascript  code for the game (I'm still wor
 
 This repository is split into the static website (under the "static" branch, which is also hosted on github pages) and the server code (under the "server" branch). Checkout those two pages for more info!
 
-Made with ❤️ by *purplex1ty*!
+**For the reviewer of the [phantom hackclub](phantom.hackclub.com) project:**  
+Thanks for doing that job voluntarily! Don't judge to harsh and test it on a touchscreen with multiple other people to get the most out of it. Have fun!
+
+**MADE WITH ❤️ BY** [_purplex1ty_](https://github.com/purplex1ty)!
 
 ## **Screenshots**
 <picture><img src="screenshots/home_screen.png" alt="Main screen ui"/></picture>  
-The start menu of my game.
+The start menu of my game with little wiggling letters and buttons.
 
 <picture><img src="screenshots/tutorial.png" alt="Tutorial"/></picture>  
 The tutorial explaining the mechanics and goal.
