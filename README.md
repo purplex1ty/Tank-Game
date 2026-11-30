@@ -10,7 +10,26 @@ This repository is split into the static website (under the "static" branch, whi
 Made with ❤️ by *purplex1ty*!
 
 ## **Screenshots**
-<picture><img src="screenshots/image.png" alt="In-Game Screenshot while countdown is running"/></picture>
+<picture><img src="screenshots/home_screen.png" alt="Main screen ui"/></picture>  
+The start menu of my game.
+
+<picture><img src="screenshots/tutorial.png" alt="Tutorial"/></picture>  
+The tutorial explaining the mechanics and goal.
+
+<picture><img src="screenshots/countdown.png" alt="Countdown finishing"/></picture>  
+The countdown finishing.
+
+<picture><img src="screenshots/health&shield.png" alt="Healthbars & Shield mechanics"/></picture>  
+Show case of high resolution canvas, healthbars and the shield mechanic.
+
+<picture><img src="screenshots/destroyed_tank.png" alt="Destroyed tank with particles"/></picture>  
+Particle effects for destroyed tanks.
+
+<picture><img src="screenshots/bullet&tire_particles.png" alt="Bullet &tire particles.png"/></picture>
+Particle effects for bullets and tires.
+
+<picture><img src="screenshots/win_screen.png" alt="Win screen"/></picture>
+Win screen ui with animations.
 
 ## **Tools used**
 - [GitHub](https://github.com) of course (for hosting and source control)
