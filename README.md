@@ -9,7 +9,10 @@ This repository is split into the static website (under the "static" branch, whi
 
 Made with ❤️ by *purplex1ty*!
 
-## Tools used
+## **Screenshots**
+    [In-Game shot](screenshots/image.png)
+
+## **Tools used**
 - [GitHub](https://github.com) of course (for hosting and source control)
 - [Visual Studio Code](https://code.visualstudio.com/) for writing html & js code
 - [Figma](https://figma.com) for designing **all** assets
@@ -17,8 +20,8 @@ Made with ❤️ by *purplex1ty*!
 - do I have to list [google](https://google.com)? Well of course I used it for searching for reference images
 - different website like [MDN Web-Docs](https://developer.mozilla.org/en-US/) for writing my code
 
-## Static
+## **Static**
 Find the html & javascript code and demo [here](https://github.com/C-PLUS-PLUSandPYTHON/Tank-Game/tree/static)!
 
-## Server
+## **Server**
 Code for esp32 hosting [here](https://github.com/C-PLUS-PLUSandPYTHON/Tank-Game/tree/server)
